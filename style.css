@@ -1,0 +1,44 @@
+/* Base e rolagem suave */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Elevação discreta nos cards */
+.card-elevated {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-elevated:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(11, 43, 30, 0.1);
+}
+
+/* Destaque nas barras do gráfico */
+.chart-bar {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.chart-bar:hover {
+  opacity: 0.88;
+  transform: scaleY(1.03);
+  transform-origin: bottom;
+}
+
+/* Barra de rolagem discreta para navegação mobile */
+::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
